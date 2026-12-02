@@ -1,0 +1,14 @@
+{
+  "name": "astro-incremental-unocss-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "astro build",
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "astro": "7.4.13",
+    "@unocss/astro": "66.7.5",
+    "unocss": "66.7.5"
+  }
+}
